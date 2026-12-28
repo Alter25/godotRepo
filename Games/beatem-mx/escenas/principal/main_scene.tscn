@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://lywh60iti13c"]
+
+[ext_resource type="PackedScene" uid="uid://dir7nuq6t3ifj" path="res://escenas/Personajes/Protagonista/protagonista.tscn" id="1_12o68"]
+
+[node name="MainScene" type="Node2D" unique_id=208189673]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=423717834]
+zoom = Vector2(3, 3)
+
+[node name="Protagonista" parent="." unique_id=592431821 instance=ExtResource("1_12o68")]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dplsar8fiwodp"]
+
+[ext_resource type="Texture2D" uid="uid://bawv274pv6hsv" path="res://sprites/tile_sets/ground/ground.png" id="1_7dyb3"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ahhdk"]
+texture = ExtResource("1_7dyb3")
+0:0/0 = 0
+1:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_lwdl2"]
+sources/0 = SubResource("TileSetAtlasSource_ahhdk")
+
+[node name="Nivel1" type="Node2D" unique_id=422309026]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1532588131]
+position = Vector2(-283, -271)
+tile_set = SubResource("TileSet_lwdl2")

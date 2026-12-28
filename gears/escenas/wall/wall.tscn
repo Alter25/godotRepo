@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bvf0mo375r4xd"]
+
+[ext_resource type="Script" uid="uid://w7q1v4btvf6i" path="res://escenas/wall/wall.gd" id="1_tph06"]
+[ext_resource type="Texture2D" uid="uid://bawv274pv6hsv" path="res://sprites/tile_sets/ground/ground.png" id="1_xunhr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_382ey"]
+size = Vector2(16, 16)
+
+[node name="Wall" type="StaticBody2D" unique_id=1814265469]
+collision_layer = 16
+collision_mask = 0
+script = ExtResource("1_tph06")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1629547653]
+shape = SubResource("RectangleShape2D_382ey")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1769950960]
+texture = ExtResource("1_xunhr")
+region_enabled = true
+region_rect = Rect2(0, 16, 16, 16)

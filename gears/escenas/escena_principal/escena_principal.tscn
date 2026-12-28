@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://dc1dkx6xxgyqv"]
+
+[ext_resource type="PackedScene" uid="uid://dplsar8fiwodp" path="res://escenas/nivel_1/nivel_1.tscn" id="1_pdctq"]
+[ext_resource type="PackedScene" uid="uid://5pb7x1mortkg" path="res://escenas/personaje/personaje.tscn" id="2_snxy5"]
+[ext_resource type="PackedScene" uid="uid://v43ktf68s40p" path="res://escenas/gun/gun.tscn" id="3_yoxmf"]
+[ext_resource type="PackedScene" uid="uid://bvf0mo375r4xd" path="res://escenas/wall/wall.tscn" id="4_sbgap"]
+
+[node name="EscenaPrincipal" type="Node2D" unique_id=740375794]
+
+[node name="Nivel1" parent="." unique_id=422309026 instance=ExtResource("1_pdctq")]
+position = Vector2(-21, 12)
+
+[node name="Personaje" parent="Nivel1" unique_id=1227276240 instance=ExtResource("2_snxy5")]
+
+[node name="Camera2D" type="Camera2D" parent="Nivel1/Personaje" unique_id=827057816]
+zoom = Vector2(2, 2)
+
+[node name="Gun" parent="Nivel1/Personaje" unique_id=739361139 instance=ExtResource("3_yoxmf")]
+position = Vector2(5, 14)
+
+[node name="Wall" parent="Nivel1" unique_id=1814265469 instance=ExtResource("4_sbgap")]
+position = Vector2(204, -71)
+
+[node name="Wall10" parent="Nivel1" unique_id=104421784 instance=ExtResource("4_sbgap")]
+position = Vector2(204, -55)
+
+[node name="Wall11" parent="Nivel1" unique_id=742323171 instance=ExtResource("4_sbgap")]
+position = Vector2(204, -39)
+
+[node name="Wall12" parent="Nivel1" unique_id=1483270959 instance=ExtResource("4_sbgap")]
+position = Vector2(204, -24)
+
+[node name="Wall2" parent="Nivel1" unique_id=1016736064 instance=ExtResource("4_sbgap")]
+position = Vector2(204.76663, -7.713051)
+metadata/_scene_painted = true
+
+[node name="Wall3" parent="Nivel1" unique_id=1547795235 instance=ExtResource("4_sbgap")]
+position = Vector2(204.96991, 8.75309)
+metadata/_scene_painted = true
+
+[node name="Wall4" parent="Nivel1" unique_id=290357313 instance=ExtResource("4_sbgap")]
+position = Vector2(205.3765, 25.21923)
+metadata/_scene_painted = true
+
+[node name="Wall5" parent="Nivel1" unique_id=1878864488 instance=ExtResource("4_sbgap")]
+position = Vector2(192, 37)
+metadata/_scene_painted = true
+
+[node name="Wall6" parent="Nivel1" unique_id=1028452051 instance=ExtResource("4_sbgap")]
+position = Vector2(176, 37)
+metadata/_scene_painted = true
+
+[node name="Wall7" parent="Nivel1" unique_id=1716446917 instance=ExtResource("4_sbgap")]
+position = Vector2(160, 37)
+metadata/_scene_painted = true
+
+[node name="Wall8" parent="Nivel1" unique_id=2003105063 instance=ExtResource("4_sbgap")]
+position = Vector2(144, 37)
+metadata/_scene_painted = true
+
+[node name="Wall9" parent="Nivel1" unique_id=145721042 instance=ExtResource("4_sbgap")]
+position = Vector2(128, 37)
+metadata/_scene_painted = true
+
+[node name="Wall13" parent="Nivel1" unique_id=723449104 instance=ExtResource("4_sbgap")]
+position = Vector2(112, 37)
+metadata/_scene_painted = true

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://5pb7x1mortkg"]
+
+[ext_resource type="Texture2D" uid="uid://dpmof4loxs07x" path="res://escenas/personaje/personaje.png" id="1_jqp8e"]
+[ext_resource type="Script" uid="uid://iqt1p00pvndv" path="res://escenas/personaje/personaje.gd" id="1_yv5yb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yv5yb"]
+atlas = ExtResource("1_jqp8e")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wky4x"]
+atlas = ExtResource("1_jqp8e")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3eqy"]
+atlas = ExtResource("1_jqp8e")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dsp2h"]
+atlas = ExtResource("1_jqp8e")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8trwc"]
+atlas = ExtResource("1_jqp8e")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvrxm"]
+atlas = ExtResource("1_jqp8e")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5iecw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yv5yb")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wky4x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3eqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dsp2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8trwc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvrxm")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_382ey"]
+size = Vector2(27, 26)
+
+[node name="Personaje" type="CharacterBody2D" unique_id=320031536 node_paths=PackedStringArray("animacion")]
+collision_mask = 16
+script = ExtResource("1_yv5yb")
+animacion = NodePath("Animation")
+
+[node name="Animation" type="AnimatedSprite2D" parent="." unique_id=970618417]
+sprite_frames = SubResource("SpriteFrames_5iecw")
+animation = &"walk"
+frame_progress = 0.1759237
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1326197768]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_382ey")

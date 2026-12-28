@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://v43ktf68s40p"]
+
+[ext_resource type="Script" uid="uid://2s0j5kbmqrq4" path="res://escenas/gun/gun.gd" id="1_juxp0"]
+[ext_resource type="Texture2D" uid="uid://bginh2kshuv5c" path="res://sprites/gun/gun.png" id="1_tt4jv"]
+[ext_resource type="PackedScene" uid="uid://1eks8m4b82kl" path="res://escenas/bullet/bullet.tscn" id="2_d86hk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_juxp0"]
+atlas = ExtResource("1_tt4jv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tt4jv"]
+atlas = ExtResource("1_tt4jv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d86hk"]
+atlas = ExtResource("1_tt4jv")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aik6j"]
+atlas = ExtResource("1_tt4jv")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j3n53"]
+atlas = ExtResource("1_tt4jv")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_382ey"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_juxp0")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tt4jv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d86hk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aik6j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j3n53")
+}],
+"loop": 1,
+"name": &"shot",
+"speed": 20.0
+}]
+
+[node name="Gun" type="Node2D" unique_id=739361139]
+script = ExtResource("1_juxp0")
+bullet_scene = ExtResource("2_d86hk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1207505769]
+position = Vector2(-23.000002, 0)
+scale = Vector2(0.8125, 0.8125)
+sprite_frames = SubResource("SpriteFrames_382ey")
+animation = &"shot"
+offset = Vector2(32, 0)
+
+[node name="GunCross" type="Marker2D" parent="." unique_id=1946409924]
+unique_name_in_owner = true
+position = Vector2(11.64, 0)
+
+[node name="SemiAuto" type="Timer" parent="." unique_id=117642901]
+wait_time = 0.538
+one_shot = true
+
+[node name="Automatic" type="Timer" parent="." unique_id=1994636639]
+wait_time = 0.05
+one_shot = true
